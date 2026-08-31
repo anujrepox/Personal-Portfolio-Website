@@ -1,0 +1,6 @@
+{
+  "name": "DevFolio - Full-Stack Developer Portfolio",
+  "description": "Full-stack personal portfolio showcasing featured projects, system architectures, interactive live demos, skill matrix, and Express backend database API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
